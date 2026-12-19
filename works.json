@@ -1,5 +1,5 @@
 {
-  "_說明": "每張圖的作者。路徑相對於這個資料夾。artist 空白＝不知道作者，網站就不標。網站不替圖加標題，只標是誰畫的。新增圖檔後在 works 補一筆即可，沒補的圖也會出現在網站上（作者從檔名取）。",
+  "_說明": "每張圖的作者。路徑相對於這個資料夾。artist 空白＝不知道作者，網站就不標。網站不替圖加標題，只標是誰畫的。新增圖檔後在 works 的最前面補一筆即可（網站照這個順序排，新的在最上面），沒補的圖也會出現在網站上（作者從檔名取）。",
   "themes": {
     "outfit-prediction-2026": {
       "zh": "新衣裝預測圖",
@@ -14,6 +14,10 @@
     }
   },
   "works": [
+    {
+      "file": "general/想貓_點陣琉璃.png",
+      "artist": "想貓"
+    },
     {
       "file": "general/楊司彌_デビューおめでとう.jpg",
       "artist": "楊司彌"
@@ -79,10 +83,6 @@
     {
       "file": "general/哥吉拉GODZILLA_線稿.jpeg",
       "artist": "哥吉拉·GODZILLA"
-    },
-    {
-      "file": "general/想貓_點陣琉璃.png",
-      "artist": "想貓"
     },
     {
       "file": "themes/outfit-prediction-2026/CozyLife_預測圖.jpg",

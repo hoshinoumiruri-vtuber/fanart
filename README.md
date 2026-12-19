@@ -25,7 +25,7 @@ The copyright of each picture belongs to its creator. Please do not repost, edit
 ## 新增一張圖
 
 1. 把圖放進 `general/`（或某個主題的資料夾）。
-2. 在 `works.json` 的 `works` 補一筆：`file`、`artist`（不知道作者就留空，網站不會標）。網站不替圖加標題，只標是誰畫的。
+2. 在 `works.json` 的 `works` **最前面**補一筆（網站照這個順序排，新的在最上面）：`file`、`artist`（不知道作者就留空，網站不會標）。網站不替圖加標題，只標是誰畫的。
 3. 有新的主題企劃時，在 `themes` 加一個主題，並建同名資料夾。
 
-直接把圖丟進資料夾、沒有補 `works.json` 也可以，網站仍會顯示（作者從檔名取）。
+直接把圖丟進資料夾、沒有補 `works.json` 也可以，網站仍會顯示（作者從檔名取），但會排在最後面。
