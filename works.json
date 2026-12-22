@@ -15,12 +15,11 @@
   },
   "works": [
     {
-      "file": "general/想貓_點陣琉璃動圖.gif",
-      "artist": "想貓"
-    },
-    {
       "file": "general/想貓_點陣琉璃.png",
-      "artist": "想貓"
+      "artist": "想貓",
+      "alt": "general/想貓_點陣琉璃動圖.gif",
+      "alt_zh": "動圖",
+      "alt_ja": "アニメーション"
     },
     {
       "file": "general/楊司彌_デビューおめでとう.jpg",
